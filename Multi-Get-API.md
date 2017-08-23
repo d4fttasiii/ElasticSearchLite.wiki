@@ -14,4 +14,4 @@ var documents = MGet.FromIndex("indexname")
 * **FromIndex** requires the index's name as parameter where your documents are located
 * **Returns** sets the return type (has to be a class which implements the IElasticPoco interface)
 * **ByIds** method requires the ids of the documents requested (parameter array)
-* **ExecuteWith** send the request to Elasticsearch using your client object and returns a list of your requested documents
+* **ExecuteWith** sends the request to Elasticsearch using your client object and returns a list of your requested documents
